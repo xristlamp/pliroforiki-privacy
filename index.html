@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Πολιτική Απορρήτου — Πληροφορική Γ' Λυκείου</title>
+  <meta name="description" content="Πολιτική Απορρήτου της εφαρμογής Πληροφορική Γ' Λυκείου (ΑΕΠΠ / ΓΛΩΣΣΑ)." />
+  <style>
+    :root {
+      --bg: #070B1A;
+      --card: #0E1530;
+      --text: #E8ECF6;
+      --muted: #9AA6C4;
+      --cyan1: #0066FF;
+      --cyan2: #00D4FF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 80px; }
+    .logo {
+      width: 82px; height: 82px; border-radius: 24px;
+      background: linear-gradient(135deg, var(--cyan1), var(--cyan2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 50px; font-weight: 900; color: #fff;
+      box-shadow: 0 6px 30px rgba(0, 212, 255, 0.4);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 26px; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 28px; font-size: 14px; }
+    .card {
+      background: var(--card); border-radius: 18px; padding: 22px 24px;
+      margin-bottom: 16px; border: 1px solid rgba(255,255,255,0.05);
+    }
+    h2 { font-size: 16px; margin: 0 0 8px; color: #fff; }
+    p, li { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+    ul { margin: 0; padding-left: 20px; }
+    a { color: var(--cyan2); }
+    .foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">π</div>
+    <h1>Πολιτική Απορρήτου</h1>
+    <p class="sub">Πληροφορική Γ' Λυκείου — Τελευταία ενημέρωση: Ιούλιος 2026</p>
+
+    <div class="card">
+      <h2>1. Ποιοι είμαστε</h2>
+      <p>Η εφαρμογή «Πληροφορική Γ' Λυκείου» είναι εκπαιδευτικό εργαλείο για μαθητές
+      που μελετούν ψευδοκώδικα και ΓΛΩΣΣΑ (ΑΕΠΠ). Δεν ανήκουμε σε εμπορική εταιρεία
+      και δεν αντλούμε κέρδη από τα δεδομένα σου.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Δεδομένα που συλλέγουμε</h2>
+      <ul>
+        <li>Email διεύθυνση — χρησιμοποιείται μόνο για αναγνώριση του λογαριασμού σου.</li>
+        <li>Όνομα εμφάνισης — το όνομα που ορίζεις εσύ και εμφανίζεται στην εφαρμογή.</li>
+        <li>Πρόοδος μαθημάτων &amp; XP — αποθηκεύονται τοπικά στη συσκευή σου. Αν συνδεθείς
+        με λογαριασμό, το όνομα εμφάνισης και το XP σου αποθηκεύονται και στο cloud
+        (Firebase Firestore) ώστε να εμφανίζονται στην κατάταξη (leaderboard) και στις ομάδες.</li>
+        <li>Ομάδες τάξης — αν συμμετέχεις σε ομάδα, αποθηκεύεται η συμμετοχή σου και η
+        πρόοδός σε αναθέσεις, ώστε να τα βλέπει ο καθηγητής/διαχειριστής της ομάδας.</li>
+      </ul>
+      <p style="margin-top:10px">Δεν συλλέγουμε διεύθυνση IP, τοποθεσία, cookies ή οποιαδήποτε
+      άλλη πληροφορία ταυτοποίησης.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Πώς χρησιμοποιούμε τα δεδομένα</h2>
+      <ul>
+        <li>Αυθεντικοποίηση (σύνδεση / δημιουργία λογαριασμού)</li>
+        <li>Εμφάνιση του ονόματός σου μέσα στην εφαρμογή</li>
+        <li>Εμφάνιση της κατάταξης (leaderboard) και λειτουργία των ομάδων τάξης</li>
+      </ul>
+      <p style="margin-top:10px">Δεν πουλάμε, δεν ενοικιάζουμε και δεν κοινοποιούμε τα
+      δεδομένα σου σε τρίτους για εμπορικούς σκοπούς.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Τεχνολογίες τρίτων</h2>
+      <p>Χρησιμοποιούμε το Firebase Authentication και το Firebase Firestore (Google LLC)
+      για ασφαλή αποθήκευση κωδικών, την κατάταξη και τις ομάδες. Η Google LLC συμμορφώνεται
+      με τον GDPR ως Εκτελών Επεξεργασία (Data Processor). Δεν χρησιμοποιούμε Google Analytics
+      ή άλλα εργαλεία παρακολούθησης.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Τα δικαιώματά σου (GDPR)</h2>
+      <ul>
+        <li>Δικαίωμα πρόσβασης: Μπορείς να δεις τα δεδομένα σου μέσα από την εφαρμογή.</li>
+        <li>Δικαίωμα διόρθωσης: Μπορείς να αλλάξεις το όνομά σου οποτεδήποτε.</li>
+        <li>Δικαίωμα διαγραφής: Η επιλογή «Διαγραφή λογαριασμού» διαγράφει μόνιμα όλα τα δεδομένα σου.</li>
+        <li>Δικαίωμα φορητότητας: Τα δεδομένα σου είναι ελάχιστα και δεν απαιτούν εξαγωγή.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>6. Ηλικία χρηστών</h2>
+      <p>Η εφαρμογή απευθύνεται σε μαθητές Γ' Λυκείου (έφηβοι). Δεν απευθύνεται σκόπιμα
+      σε παιδιά κάτω των 13 ετών.</p>
+    </div>
+
+    <div class="card">
+      <h2>7. Ασφάλεια δεδομένων</h2>
+      <p>Οι κωδικοί αποθηκεύονται κρυπτογραφημένοι μέσω Firebase. Δεν αποθηκεύουμε κωδικούς
+      σε απλό κείμενο. Η επικοινωνία με τους διακομιστές γίνεται μέσω HTTPS.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Επικοινωνία</h2>
+      <p>Για οποιοδήποτε ερώτημα σχετικά με τα δεδομένα σου, επικοινώνησε μαζί μας στο:
+      <a href="mailto:pliroforiki.app@gmail.com">pliroforiki.app@gmail.com</a></p>
+    </div>
+
+    <p class="foot">© 2026 Πληροφορική Γ' Λυκείου</p>
+  </div>
+</body>
+</html>
